@@ -1,0 +1,4 @@
+version: 1
+merge:
+  mode: pull-request
+  default_branch: main
